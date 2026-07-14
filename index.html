@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mission Birthday</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= Loading Screen ================= -->
+
+<div id="loading-screen">
+
+    <div class="terminal">
+        <div class="logo">
+
+    🌙
+
+    <h1>MISSION</h1>
+
+    <h2>BIRTHDAY</h2>
+
+</div>
+
+        <div id="typing"></div>
+
+        <button id="startBtn">
+            BEGIN MISSION
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= Game Screen ================= -->
+ <div id="hud">
+
+    <h2>MISSION PROGRESS</h2>
+
+    <p id="counter">
+
+        Items : 0 / 5
+
+    </p>
+
+</div>
+
+<div id="popup"></div>
+<div id="guide">
+    <h2>🤖 AI Assistant</h2>
+    <p id="guideText"></p>
+</div>
+
+<div id="game">
+
+    <div class="sky"></div>
+
+    <div class="moon"></div>
+    <div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+    <div class="stars"></div>
+    <!-- Player -->
+     <!-- Player -->
+
+<div id="player">
+
+    😊
+    
+</div>
+
+<div id="treasure" style="display:none;">
+    📦
+</div>
+
+<div id="letter" style="display:none;">
+
+    <div id="envelope">
+        <div class="envelope-body"></div>
+        <div class="envelope-flap"></div>
+    </div>
+
+   <div class="letter-box">
+
+    <h1>🎂 Happy Birthday Preeti 🎂</h1>
+
+    <p id="birthdayText"></p>
+
+    <button id="closeLetter">
+        ❤️ Close
+    </button>
+
+</div>
+</div>
+
+<div id="portal">
+    🌀
+</div>
+<canvas id="fireworks">
+    ✺⋆✴︎ ̊.⋆*ੈ✩‧₊˚🎉
+</canvas>
+<!-- ================= Collectibles ================= -->
+
+<div class="item tree" id="tree1">🌳</div>
+<div class="item tree" id="tree2">🌳</div>
+
+<div class="item flower" id="flower1">🌸</div>
+<div class="item flower" id="flower2">🌼</div>
+
+<div class="item gift" id="gift">🎁</div>
+
+<div class="item cake" id="cake">🎂</div>
+
+<div class="item star" id="star">⭐</div>
+
+<div class="item heart" id="heart">❤️</div>
+
+<div class="item balloon" id="balloon">🎈</div>
+
+    <div class="ground"></div>
+
+</div>
+
+<div id="endingScreen">
+
+    <h1>🎂 Happy Birthday Preeti ❤️</h1>
+
+    <p>
+        May your smile always shine brighter than the stars.<br><br>
+
+        Wishing you endless happiness,<br>
+        success and beautiful memories.
+    </p>
+
+    <h2>✨ Made with Love by Ankit ✨</h2>
+
+    <button id="restartGame">🔄 Play Again</button>
+
+</div>
+<script src="script.js"></script>
+<audio id="bgMusic" loop>
+    <source src="Happy-Birthday-My-Love.mp3" type="audio/mpeg">
+</audio>
+<!-- ================= MOBILE JOYSTICK ================= -->
+
+<div id="joystickContainer">
+
+    <div id="joystickBase">
+
+        <div id="joystickStick"></div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
